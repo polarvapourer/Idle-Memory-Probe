@@ -48,7 +48,7 @@ python -m unittest -v
 
 ## Download
 
-A Windows build, `IdleMemoryProbe.exe`, is attached to each release. It is not code-signed, so Windows SmartScreen may warn on first run. Check the SHA256 value in the release notes with `Get-FileHash IdleMemoryProbe.exe`.
+A Windows build, `Idle_Memory_Probe.exe`, is attached to each release. It is not code-signed, so Windows SmartScreen may warn on first run. Check the SHA256 value in the release notes with `Get-FileHash Idle_Memory_Probe.exe`.
 
 To build it yourself:
 
